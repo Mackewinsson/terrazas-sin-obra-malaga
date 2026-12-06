@@ -109,6 +109,14 @@ export function InteractiveCalculator() {
         </div>
         <a
           href="#presupuesto"
+          onClick={() => {
+            const summary = `${units} m², ${activeOption.label} (est. ${minTotal.toLocaleString("es-ES")}–${maxTotal.toLocaleString("es-ES")} €)`;
+            window.dispatchEvent(
+              new CustomEvent("terrazas:prefill-lead", {
+                detail: { city, details: summary },
+              })
+            );
+          }}
           className="inline-flex items-center justify-center rounded-lg bg-emerald-500 px-5 py-2.5 text-sm font-semibold text-slate-950 hover:bg-emerald-400 transition-colors shrink-0"
         >
           Pedir precio cerrado en {city}

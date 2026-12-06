@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, type FormEvent } from "react";
+import { useEffect, useState, type FormEvent } from "react";
 import { nicheConfig } from "@/config/niche.config";
 
 export function LeadCaptureCta() {
@@ -10,6 +10,22 @@ export function LeadCaptureCta() {
   const [city, setCity] = useState(areaServed[0] ?? "Málaga");
   const [details, setDetails] = useState("");
   const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle");
+
+  useEffect(() => {
+    function handlePrefill(event: Event) {
+      const customEvent = event as CustomEvent<{ city?: string; details?: string }>;
+      if (customEvent.detail?.city) {
+        setCity(customEvent.detail.city);
+      }
+      if (customEvent.detail?.details) {
+        setDetails(customEvent.detail.details);
+      }
+      setStatus("idle");
+    }
+
+    window.addEventListener("terrazas:prefill-lead", handlePrefill);
+    return () => window.removeEventListener("terrazas:prefill-lead", handlePrefill);
+  }, []);
 
   async function handleSubmit(e: FormEvent) {
     e.preventDefault();
@@ -55,8 +71,17 @@ export function LeadCaptureCta() {
       <p className="mt-1 text-sm text-slate-600">{monetization.ctaSubtitle}</p>
 
       {status === "sent" ? (
-        <div className="mt-4 rounded-lg bg-emerald-50 border border-emerald-200 p-4 text-sm text-emerald-900 font-medium">
-          Solicitud recibida. Un técnico especialista en {city} se pondrá en contacto contigo.
+        <div className="mt-4 rounded-lg bg-emerald-50 border border-emerald-200 p-4 text-sm text-emerald-900 font-medium flex flex-wrap items-center justify-between gap-3">
+          <span>
+            Solicitud recibida. Un técnico especialista en {city} se pondrá en contacto contigo.
+          </span>
+          <button
+            type="button"
+            onClick={() => setStatus("idle")}
+            className="text-xs font-semibold text-emerald-800 underline underline-offset-2 hover:text-emerald-950 cursor-pointer"
+          >
+            Enviar otra consulta
+          </button>
         </div>
       ) : (
         <form onSubmit={handleSubmit} className="mt-5 grid gap-4 sm:grid-cols-2">
