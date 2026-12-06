@@ -7,8 +7,8 @@ export function SiteFooter() {
   const zonePages = nichePages.filter((p) => p.slug.startsWith("zonas/"));
 
   return (
-    <footer className="mt-auto border-t border-[var(--theme-border)] bg-[var(--theme-surface)] py-10 text-xs text-[var(--theme-muted)]">
-      <div className="mx-auto max-w-5xl px-4 grid gap-6 sm:grid-cols-2">
+    <footer className="mt-auto border-t border-[var(--theme-border)] bg-[var(--theme-surface)] pb-20 md:pb-0 text-xs text-[var(--theme-muted)]">
+      <div className="mx-auto max-w-5xl px-4 py-10 grid gap-6 sm:grid-cols-2">
         <div>
           <p className="font-bold text-sm text-[var(--theme-text)]">{nicheConfig.brandName}</p>
           <p className="mt-1.5 leading-relaxed">{nicheConfig.description}</p>
