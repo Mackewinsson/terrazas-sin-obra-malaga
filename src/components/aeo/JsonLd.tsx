@@ -18,6 +18,17 @@ export function JsonLd({ page }: JsonLdProps) {
       inLanguage: nicheConfig.language,
     },
     {
+      "@type": "HomeAndConstructionBusiness",
+      "@id": `${nicheConfig.domain}/#organization`,
+      name: nicheConfig.brandName,
+      url: `${nicheConfig.domain}/`,
+      description: nicheConfig.description,
+      areaServed: nicheConfig.areaServed.map((city) => ({
+        "@type": "City",
+        name: city,
+      })),
+    },
+    {
       "@type": "Article",
       "@id": `${canonicalUrl}#article`,
       mainEntityOfPage: canonicalUrl,
@@ -26,15 +37,17 @@ export function JsonLd({ page }: JsonLdProps) {
       datePublished: page.datePublished,
       dateModified: page.dateModified,
       inLanguage: nicheConfig.language,
+      speakable: {
+        "@type": "SpeakableSpecification",
+        cssSelector: ["h1", '[data-aeo="direct-answer"]'],
+      },
       author: {
         "@type": "Organization",
         name: nicheConfig.author.name,
         url: nicheConfig.author.url,
       },
       publisher: {
-        "@type": "Organization",
-        name: nicheConfig.brandName,
-        url: `${nicheConfig.domain}/`,
+        "@id": `${nicheConfig.domain}/#organization`,
       },
     },
     {
@@ -58,6 +71,9 @@ export function JsonLd({ page }: JsonLdProps) {
       "@id": `${canonicalUrl}#service`,
       name: page.serviceOffer.name,
       description: page.serviceOffer.description,
+      provider: {
+        "@id": `${nicheConfig.domain}/#organization`,
+      },
       areaServed: page.serviceOffer.areaServed.map((city) => ({
         "@type": "City",
         name: city,

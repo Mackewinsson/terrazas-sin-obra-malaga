@@ -32,6 +32,7 @@ export const nicheConfig = {
     "Benalmádena",
     "Torremolinos",
     "Nerja",
+    "Vélez-Málaga",
   ],
   monetization: {
     mode: "lead-gen" as "lead-gen" | "affiliate",
