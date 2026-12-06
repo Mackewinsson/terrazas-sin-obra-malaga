@@ -7,7 +7,7 @@ export interface CalculatorOption {
 }
 
 const siteUrl = (
-  process.env.SITE_URL || "https://terrazassinobramalaga.es"
+  process.env.SITE_URL || "https://terrazassinobra.com"
 ).replace(/\/+$/, "");
 
 export const nicheConfig = {
