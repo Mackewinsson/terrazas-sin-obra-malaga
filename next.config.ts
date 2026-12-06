@@ -6,6 +6,11 @@ const nextConfig: NextConfig = {
   images: {
     unoptimized: true,
   },
+  env: {
+    SITE_URL: process.env.SITE_URL ?? "",
+    LEAD_WEBHOOK_URL: process.env.LEAD_WEBHOOK_URL ?? "",
+    WHATSAPP_NUMBER: process.env.WHATSAPP_NUMBER ?? "",
+  },
   turbopack: {
     rules: {
       "*.css": {

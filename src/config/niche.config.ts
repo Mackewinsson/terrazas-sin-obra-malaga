@@ -7,7 +7,7 @@ export interface CalculatorOption {
 }
 
 const siteUrl = (
-  process.env.NEXT_PUBLIC_SITE_URL || "https://terrazassinobramalaga.es"
+  process.env.SITE_URL || "https://terrazassinobramalaga.es"
 ).replace(/\/+$/, "");
 
 export const nicheConfig = {
@@ -35,10 +35,10 @@ export const nicheConfig = {
   ],
   monetization: {
     mode: "lead-gen" as "lead-gen" | "affiliate",
-    /** Pon aquí tu webhook de n8n / Formspree / Make (o usa NEXT_PUBLIC_LEAD_WEBHOOK_URL) */
-    webhookUrl: process.env.NEXT_PUBLIC_LEAD_WEBHOOK_URL || "",
-    /** Número sin '+' para fallback o botón directo de WhatsApp (o NEXT_PUBLIC_WHATSAPP_NUMBER) */
-    whatsappNumber: process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "34600000000",
+    /** Pon aquí tu webhook de n8n / Formspree / Make (o usa LEAD_WEBHOOK_URL en Coolify) */
+    webhookUrl: process.env.LEAD_WEBHOOK_URL || "",
+    /** Número sin '+' para fallback o botón directo de WhatsApp (o WHATSAPP_NUMBER en Coolify) */
+    whatsappNumber: process.env.WHATSAPP_NUMBER || "34600000000",
     ctaTitle: "Solicita presupuesto técnico sin compromiso",
     ctaSubtitle:
       "Conectamos tu caso con 1–2 aplicadores homologados en tu municipio. Respuesta en menos de 24 h.",
