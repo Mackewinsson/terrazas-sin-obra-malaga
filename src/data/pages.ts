@@ -877,6 +877,410 @@ export const blogPages: NichePageData[] = [
       "precios/impermeabilizar-terraza-sin-obras-malaga",
     ],
   },
+  {
+    slug: "blog/cuanto-cuesta-impermeabilizar-terraza-20-40-60-100-m2",
+    title: "Cuánto Cuesta Impermeabilizar una Terraza de 20, 30, 40, 60 y 100 m² (2026)",
+    metaDescription:
+      "Precios reales por metro cuadrado para impermeabilizar una terraza de 20, 30, 40, 60 o 100 m² en Málaga: poliuretano transitable vs resina transparente vs con obra.",
+    kicker: "Presupuestos por Superficie · Precios 2026",
+    h1: "Cuánto cuesta impermeabilizar una terraza de 20, 30, 40, 60 y 100 m²",
+    keyMetricBadge: "28 – 45 €/m² · Mínimo obra < 25 m²: 950 €",
+    directAnswer:
+      "Impermeabilizar una terraza sin obras en Málaga cuesta entre 28 y 45 €/m² con sistemas líquidos continuos. En poliuretano transitable, 20 m² parten de 950–1.250 € por mínimo de obra; 30 m² cuestan 1.050–1.350 €; 40 m², 1.300–1.800 €; 60 m², 1.850–2.700 €, y 100 m², 3.000–4.500 €, ahorrando hasta un 55% frente a demoler el suelo.",
+    datePublished: "2026-12-07",
+    dateModified: "2026-12-07",
+    breadcrumbs: [
+      { label: "Inicio", href: "/" },
+      { label: "Blog", href: "/blog/" },
+      {
+        label: "Precios 20, 40, 60 y 100 m²",
+        href: "/blog/cuanto-cuesta-impermeabilizar-terraza-20-40-60-100-m2/",
+      },
+    ],
+    showCalculator: true,
+    serviceOffer: homePageData.serviceOffer,
+    comparisonTable: {
+      caption:
+        "Coste total estimado por superficie: sin obra (resina o poliuretano) vs reforma con obra en Málaga",
+      headers: [
+        "Superficie",
+        "Resina transparente",
+        "Poliuretano transitable",
+        "Con obra (demoler + solar)",
+      ],
+      rows: [
+        {
+          cells: ["20 m² (mínimo de obra)", "900 – 1.150 €", "950 – 1.250 €", "2.200 – 3.100 €"],
+        },
+        {
+          cells: ["30 m²", "950 – 1.250 €", "1.050 – 1.350 €", "2.900 – 4.100 €"],
+        },
+        {
+          cells: ["40 m²", "1.200 – 1.600 €", "1.300 – 1.800 €", "3.600 – 5.200 €"],
+          highlighted: true,
+        },
+        {
+          cells: ["60 m²", "1.750 – 2.400 €", "1.850 – 2.700 €", "5.100 – 7.500 €"],
+          highlighted: true,
+        },
+        {
+          cells: ["100 m²", "2.800 – 4.000 €", "3.000 – 4.500 €", "8.000 – 12.000 €"],
+        },
+      ],
+      footnote:
+        "Precios orientativos en Málaga y Costa del Sol (IVA no incluido). Incluyen limpieza, sellado de juntas y sumideros, imprimación y doble capa alifática UV.",
+    },
+    sections: [
+      {
+        heading: "Cuánto cuesta impermeabilizar una terraza por metro cuadrado",
+        paragraphs: [
+          "Si buscas una referencia rápida por metro cuadrado para terrazas transitables en buen estado estructural, el coste profesional sin levantar baldosas se mueve entre 28 y 40 €/m² en resina transparente alifática y entre 30 y 45 €/m² en poliuretano líquido pigmentado.",
+          "En contraste, la impermeabilización tradicional con obra (demolición de solado, retirada de escombros, tela asfáltica bicapa, mortero y nueva baldosa) rara vez baja de 80 a 130 €/m².",
+        ],
+        bullets: [
+          "Resina transparente (28–40 €/m²): conserva el pavimento cerámico o de barro a la vista.",
+          "Poliuretano líquido transitable (30–45 €/m²): puentea microfisuras de hasta 2 mm y resiste mobiliario de jardín.",
+          "Reforma tradicional con obra (80–130 €/m²): multiplica el presupuesto entre 2 y 3 veces y genera semanas de escombros.",
+        ],
+      },
+      {
+        heading: "Terrazas pequeñas de 20 y 30 metros: el mínimo de obra",
+        paragraphs: [
+          "Al calcular cuánto cuesta impermeabilizar una terraza de 20 metros o de 30 metros, el precio por metro cuadrado sube ligeramente respecto a un ático grande porque los costes fijos de desplazamiento, lijadora de diamante y dos o tres visitas de secado son idénticos.",
+        ],
+        bullets: [
+          "Terraza de 20 m²: se aplica un mínimo de puesta en obra de 900–1.250 € según accesos y estado de juntas.",
+          "Terraza de 30 m²: entre 950–1.250 € en membrana transparente y 1.050–1.350 € en poliuretano transitable.",
+          "Diferencia frente a obra tradicional: demoler 20–30 m² y colocar tela asfáltica nueva cuesta entre 2.200 € y 4.100 €.",
+        ],
+      },
+      {
+        heading: "Terrazas medianas y grandes de 40, 60 y 100 metros cuadrados",
+        paragraphs: [
+          "A partir de 40 m² el coste por metro cuadrado se estabiliza y desde 80–100 m² se logra un descuento por rendimiento de equipo de entre el 10% y el 15%. En comunidades de vecinos y áticos de la Costa del Sol, esta franja representa el mayor ahorro neto frente a picar el suelo.",
+        ],
+        bullets: [
+          "Terraza de 40 m²: 1.300–1.800 € en poliuretano líquido frente a 3.600–5.200 € con obra.",
+          "Terraza de 60 m²: 1.850–2.700 € en poliuretano (ahorro medio de 3.250–4.800 €).",
+          "Terraza de 100 m²: 3.000–4.500 € en poliuretano sin escombros y lista en 48–72 horas.",
+        ],
+      },
+      {
+        heading: "Qué partidas pueden variar el presupuesto final",
+        paragraphs: [
+          "Ninguna terraza es idéntica. Antes de cerrar el importe exacto conviene revisar tres detalles técnicos que suelen añadir entre 4 y 10 €/m² cuando están muy deteriorados:",
+        ],
+        bullets: [
+          "Rejuntado y reparación previa: grietas anchas, baldosas puntuales sueltas o mortero disgregado en rodapiés.",
+          "Cazoletas y sumideros: sustitución o fresado perimetral del desagüe si presenta holguras con la bajante.",
+          "Acabado antideslizante R10/R11 con árido de cuarzo: recomendable en áticos expuestos a lluvia o zonas junto a piscina.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "¿Cuánto cuesta impermeabilizar una terraza de 20 o 30 metros cuadrados?",
+        answer:
+          "En Málaga, impermeabilizar una terraza de 20 m² sin obras tiene un mínimo de intervención de 900 a 1.250 €, y una de 30 m² cuesta entre 950 y 1.350 € según el sistema (resina transparente o poliuretano transitable). Con obra tradicional supera los 2.200–4.100 €.",
+      },
+      {
+        question: "¿Cuál es el precio para una terraza de 40 m² o 60 m² sin levantar baldosas?",
+        answer:
+          "Para 40 m² el presupuesto cerrado oscila entre 1.200 € y 1.800 €, y para 60 m² entre 1.750 € y 2.700 €, incluyendo limpieza a presión, sellado de juntas y perímetros, imprimación puente y dos manos de membrana UV.",
+      },
+      {
+        question: "¿Cuánto sale impermeabilizar una terraza de 100 metros cuadrados?",
+        answer:
+          "Un ático o terraza comunitaria de 100 m² cuesta entre 2.800 € y 4.000 € en membrana transparente, o entre 3.000 € y 4.500 € con poliuretano líquido transitable, frente a los 8.000–12.000 € de levantar el pavimento completo.",
+      },
+      {
+        question: "¿Por qué hay presupuestos de 15 €/m² en pintura impermeabilizante?",
+        answer:
+          "Los presupuestos muy bajos suelen emplear caucho acrílico doméstico sin imprimación epoxi ni tratamiento de encuentros, que se ampolla y despega sobre baldosa esmaltada en 1 o 2 veranos. Un sistema profesional alifático ronda los 30–45 €/m² con 10–15 años de vida útil.",
+      },
+    ],
+    relatedSlugs: [
+      "precios/impermeabilizar-terraza-sin-obras-malaga",
+      "guias/como-impermeabilizar-terraza-80-100-m2",
+      "blog/mejor-impermeabilizante-terrazas-transitables-precio",
+    ],
+  },
+  {
+    slug: "blog/como-impermeabilizar-terraza-con-fibra-de-vidrio-o-tela-asfaltica",
+    title: "Cómo Impermeabilizar una Terraza con Fibra de Vidrio, Pintura o Tela Asfáltica",
+    metaDescription:
+      "Guía comparativa: qué es mejor en terrazas con baldosas, poliuretano con malla de fibra de vidrio, pintura antigoteras o tela asfáltica. Pasos de aplicación y precios.",
+    kicker: "Sistemas y Aplicación · Comparativa Técnica",
+    h1: "Cómo impermeabilizar una terraza con fibra de vidrio, pintura o tela asfáltica",
+    keyMetricBadge: "Poliuretano + fibra: 32–48 €/m² · 12–15 años",
+    directAnswer:
+      "Para impermeabilizar una terraza sobre baldosas sin picar, el poliuretano líquido alifático armado con malla de fibra de vidrio supera en estanqueidad a la pintura acrílica y evita las juntas soldadas de la tela asfáltica. Mientras la tela asfáltica exige levantar el suelo (80–120 €/m²), el poliuretano armado se aplica en continuo por 32–48 €/m² con 12–15 años de vida útil.",
+    datePublished: "2026-12-07",
+    dateModified: "2026-12-07",
+    breadcrumbs: [
+      { label: "Inicio", href: "/" },
+      { label: "Blog", href: "/blog/" },
+      {
+        label: "Fibra de vidrio vs tela asfáltica",
+        href: "/blog/como-impermeabilizar-terraza-con-fibra-de-vidrio-o-tela-asfaltica/",
+      },
+    ],
+    showCalculator: true,
+    serviceOffer: homePageData.serviceOffer,
+    comparisonTable: {
+      caption:
+        "Comparativa sobre terraza con baldosas: poliuretano con fibra de vidrio vs tela asfáltica vs pintura",
+      headers: [
+        "Aspecto técnico",
+        "Poliuretano + malla fibra de vidrio",
+        "Tela asfáltica (LBM)",
+        "Pintura / caucho con fibra",
+      ],
+      rows: [
+        {
+          cells: [
+            "¿Exige levantar las baldosas?",
+            "No (directo sobre soporte lijado)",
+            "Sí (para uso transitable habitual)",
+            "No (pero se pela en gres liso)",
+          ],
+          highlighted: true,
+        },
+        {
+          cells: ["Juntas y solapes", "0 juntas (membrana continua)", "Solapes termosoldados cada 1 m", "0 juntas"],
+        },
+        {
+          cells: ["Resistencia a charcos y sol UV", "Alta (certificada ETAG 005)", "Alta si queda protegida bajo solado", "Baja (se reblandece y ampolla)"],
+        },
+        {
+          cells: ["Precio instalado en Málaga", "32 – 48 €/m²", "80 – 120 €/m² (con obra)", "20 – 30 €/m²"],
+        },
+        {
+          cells: ["Durabilidad real en terraza pisable", "12 – 15 años", "15 – 20 años bajo pavimento", "3 – 5 años"],
+        },
+      ],
+      footnote:
+        "La malla de fibra de vidrio de 60–110 g/m² aporta tracción y espesor uniforme de 1,8–2,0 mm en encuentros y zonas agrietadas sin necesidad de demoler.",
+    },
+    sections: [
+      {
+        heading: "¿Qué es mejor: poliuretano o tela asfáltica?",
+        paragraphs: [
+          "La tela asfáltica (lámina bituminosa) sigue siendo un gran sistema en obra nueva cuando queda oculta bajo una capa de mortero y baldosa. Sin embargo, para reparar una terraza ya terminada obliga a picar todo el suelo existente, generar escombros y rehacer las pendientes.",
+          "El poliuretano líquido alifático —especialmente cuando se arma con velo o malla de fibra de vidrio— se adhiere directamente sobre la baldosa tratada sin un solo solape ni junta soldada por donde pueda colarse el agua.",
+        ],
+        bullets: [
+          "Sin puntos débiles: más del 70% de los fallos en telas asfálticas aparecen en los solapes o entregas a sumideros.",
+          "Peso despreciable: apenas 2 kg/m² frente a los 60–80 kg/m² de una nueva solera con baldosa.",
+          "Reparación puntual sencilla: si un golpe daña una zona en 10 años, se lija y repara localmente en una hora.",
+        ],
+      },
+      {
+        heading: "Cómo funciona la impermeabilización con fibra de vidrio y poliuretano",
+        paragraphs: [
+          "Cuando se habla de «impermeabilizar con fibra de vidrio» existen dos sistemas muy distintos: el laminado rígido de poliéster (como el de piscinas, poco recomendable en terrazas por su rigidez térmica) y el armado con velo o malla de fibra de vidrio embebido en poliuretano líquido elástico.",
+        ],
+        bullets: [
+          "El poliuretano aporta elasticidad superior al 300% para absorber dilataciones entre verano e invierno en Málaga.",
+          "La malla de fibra de vidrio (o geotextil de poliéster) mantiene un espesor constante de 1,8–2,0 mm y evita fisuras en juntas de baldosa o media caña.",
+        ],
+      },
+      {
+        heading: "Por qué falla la pintura impermeabilizante doméstica sobre baldosas",
+        paragraphs: [
+          "Muchos propietarios prueban primero a impermeabilizar la terraza con pintura antigoteras o caucho acrílico con fibra comprada en almacén de bricolaje. Sobre un gres porcelánico o esmaltado, el resultado suele durar menos de dos inviernos.",
+        ],
+        bullets: [
+          "Falta de poro: la baldosa esmaltada repele la pintura al agua si no se lija con diamante y se aplica imprimación epoxi/PU.",
+          "Hidrólisis en charcos: las pinturas acrílicas se reblandecen cuando queda agua estancada más de 48 horas.",
+        ],
+      },
+      {
+        heading: "Cómo elegir según el uso de tu terraza con baldosas",
+        paragraphs: [
+          "Si las baldosas están firmes y quieres conservar el aspecto cerámico original, aplica resina transparente alifática (28–40 €/m²). Si las juntas ya presentan microfisuras o prefieres renovar por completo la estética en gris, teja o blanco antideslizante, el poliuretano armado con malla de fibra de vidrio (32–48 €/m²) es la opción más segura.",
+        ],
+      },
+    ],
+    howTo: {
+      title: "Cómo impermeabilizar una terraza con baldosas usando fibra de vidrio y poliuretano",
+      totalTimeIso: "P2D",
+      steps: [
+        {
+          name: "Limpieza profunda y diamantado de la baldosa",
+          text: "Se lava a alta presión y se lija mecánicamente la superficie cerámica para eliminar el esmalte brillante y abrir poro de anclaje.",
+          duration: "PT3H",
+        },
+        {
+          name: "Sellado de juntas y colocación de imprimación puente",
+          text: "Se sella el perímetro y sumideros con masilla de poliuretano y se extiende una imprimación epoxi bicomponente apta para soportes no porosos.",
+          duration: "PT4H",
+        },
+        {
+          name: "Primera capa de poliuretano y embebido de malla de fibra",
+          text: "Se aplica la primera mano de poliuretano líquido y, en fresco, se asienta la malla de fibra de vidrio en encuentros, grietas o toda la superficie solapando 5 cm.",
+          duration: "PT4H",
+        },
+        {
+          name: "Segunda capa alifática UV y acabado antideslizante",
+          text: "Tras el curado de la primera capa se aplica la segunda mano de poliuretano alifático resistente a los rayos UV, con microesferas o cuarzo antideslizante si es zona de paso.",
+          duration: "PT16H",
+        },
+      ],
+    },
+    faqs: [
+      {
+        question: "¿Qué es mejor para una terraza: poliuretano con fibra o tela asfáltica?",
+        answer:
+          "Si no quieres levantar las baldosas existentes, el poliuretano alifático armado con malla de fibra de vidrio es muy superior porque forma una membrana continua sin solapes ni demoliciones. La tela asfáltica solo compensa cuando ya vas a picar todo el pavimento.",
+      },
+      {
+        question: "¿Se puede poner tela asfáltica encima de las baldosas sin quitar el suelo?",
+        answer:
+          "No es recomendable dejar la tela asfáltica vista sobre baldosas en una terraza transitable: la lámina autoprotegida con pizarra acaba despegando el granulado con mesas y sillas, y sin solera encima se deteriora antes en juntas y sumideros.",
+      },
+      {
+        question: "¿Cómo impermeabilizar una terraza con baldosas sin tapar el dibujo?",
+        answer:
+          "Si las baldosas están intactas y bien adheridas, puedes aplicar una imprimación promotora de adherencia y dos manos de membrana de poliuretano transparente alifática (28–40 €/m²), que sella todas las juntas sin alterar el color del suelo.",
+      },
+      {
+        question: "¿Sirve la fibra de vidrio de poliéster (resina de barcos) para terrazas?",
+        answer:
+          "No es lo más adecuado en terrazas exteriores grandes porque la resina de poliéster rígida tiende a cuartearse con los cambios bruscos de temperatura entre día y noche. En edificación se usa velo o malla de fibra de vidrio embebida en poliuretano elastomérico.",
+      },
+    ],
+    relatedSlugs: [
+      "blog/caucho-clorado-vs-poliuretano-transitable-terrazas",
+      "sistemas/poliurea-vs-poliuretano-terrazas",
+      "blog/como-quitar-goteras-terraza-sin-levantar-suelo",
+    ],
+  },
+  {
+    slug: "blog/cuando-no-se-puede-impermeabilizar-terraza-sin-obra",
+    title: "Cuándo NO se Puede Impermeabilizar una Terraza sin Obra (Checklist Técnico)",
+    metaDescription:
+      "Descubre por qué tienes goteras en la terraza, cuándo hay que levantar el suelo obligatoriamente, en qué época impermeabilizar y cada cuántos años renovar.",
+    kicker: "Diagnóstico Técnico · Criterio Honesto",
+    h1: "Cuándo NO se puede impermeabilizar una terraza sin obra (y cuándo sí)",
+    keyMetricBadge: "80% viable sin obra · 20% requiere demolición",
+    directAnswer:
+      "No se puede impermeabilizar una terraza sin obra cuando más del 20% de las baldosas están huecas o sueltas, existen contrapendientes con charcos superiores a 1,5 cm o el forjado presenta armaduras oxidadas y hormigón disgregado. En esos casos hay que levantar el suelo; si el soporte está firme, el sellado líquido dura 12–15 años antes de requerir mantenimiento.",
+    datePublished: "2026-12-07",
+    dateModified: "2026-12-07",
+    breadcrumbs: [
+      { label: "Inicio", href: "/" },
+      { label: "Blog", href: "/blog/" },
+      {
+        label: "Cuándo no se puede sin obra",
+        href: "/blog/cuando-no-se-puede-impermeabilizar-terraza-sin-obra/",
+      },
+    ],
+    showCalculator: true,
+    serviceOffer: homePageData.serviceOffer,
+    sections: [
+      {
+        heading: "Por qué tengo goteras en la terraza aunque las baldosas parezcan enteras",
+        paragraphs: [
+          "La mayoría de propietarios se sorprenden al ver manchas en el techo inferior cuando el suelo de la terraza parece intacto. En el 80% de los casos el agua no atraviesa la cerámica, sino las microfisuras invisibles de la lechada, el perímetro del rodapié o un sumidero desajustado.",
+          "Una vez el agua entra bajo la baldosa, viaja por la capa de arena y mortero hasta encontrar un punto débil en la vieja tela asfáltica y acaba goteando varios metros más lejos.",
+        ],
+        bullets: [
+          "Juntas de dilatación fatigadas por ciclos térmicos de 40 °C al sol.",
+          "Fisuras capilares en la unión entre el suelo horizontal y el muro del peto.",
+          "Sumideros obstruidos o con cuello de PVC fisurado que filtran alrededor de la bajante.",
+        ],
+      },
+      {
+        heading: "Las 4 señales de cuándo hay que levantar el suelo obligatoriamente",
+        paragraphs: [
+          "Aunque la impermeabilización líquida resuelve 4 de cada 5 terrazas sin escombros, aplicarla sobre un soporte en mal estado es tirar el dinero. Hay que descartar la vía sin obras y levantar el pavimento cuando se cumple alguna de estas condiciones:",
+        ],
+        bullets: [
+          "Más del 20% de baldosas huecas o bufadas: si el adhesivo está descompuesto, cualquier membrana superior se moverá y acabará fisurando.",
+          "Contrapendientes graves (charcos > 1,5 cm): si el agua corre hacia la puerta de la vivienda o forma balsas profundas, primero hay que nivelar.",
+          "Mortero de agarre encharcado sin salida de vapor: si hay litros de agua acumulados debajo y no se instalan aireadores o se espera al secado completo.",
+          "Patología estructural en el forjado: armaduras oxidadas, desprendimiento de bovedillas o desconchones graves en el techo inferior requieren saneado estructural.",
+        ],
+      },
+      {
+        heading: "Cuándo se puede impermeabilizar una terraza (época y humedad del soporte)",
+        paragraphs: [
+          "En Málaga y la Costa del Sol se puede impermeabilizar casi todo el año gracias a las más de 300 jornadas de sol, siempre que se respeten las ventanas sin lluvia ni rocío nocturno.",
+        ],
+        bullets: [
+          "Temperatura ideal de aplicación: entre 10 °C y 32 °C (evitar horas centrales de agosto a pleno sol sobre baldosa oscura).",
+          "Humedad residual del soporte inferior al 4–5%: tras un episodio de lluvia fuerte conviene esperar 48–72 horas de secado al sol antes de sellar.",
+          "Mínimo 24 horas sin precipitaciones previstas tras la última capa para garantizar un curado perfecto.",
+        ],
+      },
+      {
+        heading: "Cada cuánto tiempo hay que impermeabilizar una terraza",
+        paragraphs: [
+          "La frecuencia de renovación depende directamente del sistema instalado la vez anterior y de la exposición solar o salina (primera línea de playa vs interior):",
+        ],
+        bullets: [
+          "Caucho acrílico o pintura antigoteras: requiere repintado o retirada cada 3 a 5 años.",
+          "Membrana transparente alifática: revisión de juntas y capa de refresco cada 8 a 10 años.",
+          "Poliuretano líquido transitable alifático: vida útil de 12 a 15 años (solo precisa reponer capa superior de sellado UV si sufre mucho desgaste).",
+          "Poliurea pura proyectada en caliente: durabilidad de 15 a 25 años en cubiertas y áticos exigentes.",
+        ],
+      },
+    ],
+    howTo: {
+      title: "Checklist de diagnóstico en 4 pasos para saber si tu terraza admite solución sin obra",
+      totalTimeIso: "PT30M",
+      steps: [
+        {
+          name: "Prueba de percusión sobre las baldosas",
+          text: "Golpea suavemente con el mango de un destornillador o martillo de goma en cuadrícula de 1 m². Si menos del 20% suena hueco, el soporte es apto sin levantar.",
+          duration: "PT10M",
+        },
+        {
+          name: "Comprobación de pendientes con manguera",
+          text: "Moja la terraza durante 5 minutos y observa tras 2 horas al sol: si no quedan balsas de más de 1–1,5 cm ni agua acumulada junto a puertas, no hace falta recrecer solera.",
+          duration: "PT10M",
+        },
+        {
+          name: "Inspección de juntas, rodapiés y cazoletas",
+          text: "Revisa si las filtraciones coinciden con juntas agrietadas, encuentros con muros o sumideros; son los puntos ideales para sellado líquido armado.",
+          duration: "PT5M",
+        },
+        {
+          name: "Revisión del techo inferior o forjado",
+          text: "Comprueba si debajo solo hay manchas de humedad y pintura abombada (reparable desde arriba) o grietas con óxido estructural (requiere técnico y obra).",
+          duration: "PT5M",
+        },
+      ],
+    },
+    faqs: [
+      {
+        question: "¿Cuándo hay que levantar el suelo de una terraza para impermeabilizar?",
+        answer:
+          "Solo es obligatorio levantar el suelo cuando más del 20% de las baldosas están sueltas o huecas, existen contrapendientes severas hacia la vivienda o el mortero inferior y el forjado presentan descomposición estructural.",
+      },
+      {
+        question: "¿Cuál es la mejor época del año para impermeabilizar una terraza?",
+        answer:
+          "En Málaga la primavera y el otoño ofrecen las temperaturas más equilibradas (15–28 °C), aunque también se ejecuta en invierno y verano aprovechando 48–72 horas consecutivas de tiempo seco sin lluvia ni rocío nocturno.",
+      },
+      {
+        question: "¿Cada cuánto tiempo hay que impermeabilizar una terraza?",
+        answer:
+          "Con caucho acrílico hay que repintar cada 3–5 años. Un sistema profesional de poliuretano líquido alifático dura de 12 a 15 años, y la poliurea pura alcanza entre 15 y 25 años sin perder estanqueidad.",
+      },
+      {
+        question: "¿Qué ocurre si impermeabilizo sin obra teniendo agua atrapada bajo las baldosas?",
+        answer:
+          "El agua retenida se evapora con el calor del verano y puede empujar hacia arriba formando ampollas en la membrana nueva. Por eso antes de sellar medimos humedad con higrómetro y, si hace falta, dejamos secar o colocamos aireadores de cubierta.",
+      },
+    ],
+    relatedSlugs: [
+      "blog/humedades-techo-debajo-de-terraza-solucion",
+      "blog/como-quitar-goteras-terraza-sin-levantar-suelo",
+      "precios/impermeabilizar-terraza-sin-obras-malaga",
+    ],
+  },
 ];
 
 export const nichePages: NichePageData[] = [
