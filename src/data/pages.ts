@@ -427,8 +427,461 @@ function buildZonePage(zone: ZoneSpec): NichePageData {
   };
 }
 
+export const blogPages: NichePageData[] = [
+  {
+    slug: "blog/como-quitar-goteras-terraza-sin-levantar-suelo",
+    title: "Cómo Quitar Goteras en una Terraza sin Levantar el Suelo (2026) | Precios",
+    metaDescription:
+      "Guía paso a paso para eliminar goteras y filtraciones en terrazas transitables sin picar la baldosa en Málaga. Sistemas líquidos, precios por m² y plazos.",
+    kicker: "Guía Práctica · Reparación sin Escombros",
+    h1: "Cómo quitar goteras en una terraza sin levantar el suelo (2026)",
+    keyMetricBadge: "28 – 75 €/m² · Ejecución en 24–48 h",
+    directAnswer:
+      "Quitar goteras en una terraza sin levantar el suelo cuesta entre 28 € y 75 €/m² en Málaga y se ejecuta en 24 a 48 horas. El procedimiento consiste en limpiar y abrir el poro de la baldosa, sellar juntas y sumideros con masilla de poliuretano, aplicar imprimación adherente y extender dos capas de membrana continua alifática (poliuretano, poliurea o resina transparente).",
+    datePublished: "2026-12-07",
+    dateModified: "2026-12-07",
+    breadcrumbs: [
+      { label: "Inicio", href: "/" },
+      { label: "Blog", href: "/blog/" },
+      {
+        label: "Quitar goteras sin levantar el suelo",
+        href: "/blog/como-quitar-goteras-terraza-sin-levantar-suelo/",
+      },
+    ],
+    showCalculator: true,
+    serviceOffer: homePageData.serviceOffer,
+    sections: [
+      {
+        heading: "¿Cuándo se puede reparar sin demoler el pavimento?",
+        paragraphs: [
+          "En más del 80% de las terrazas de Málaga y la Costa del Sol, la filtración no proviene de una rotura estructural del forjado, sino del envejecimiento de las juntas de lechada, fisuras en el encuentro con el peto o cazoletas de desagüe mal selladas.",
+          "Si las baldosas están firmemente adheridas al mortero y las pendientes evacuan el agua sin embalsamientos profundos, puedes sellar toda la superficie por encima sin generar escombros ni pedir licencia de obra mayor.",
+        ],
+        bullets: [
+          "Soporte firme: al golpear con el mango de un destornillador, menos del 10% de las piezas suenan a hueco.",
+          "Pendiente mínima operativa: el agua no deja charcos superiores a 5 mm tras 2 horas de secado al sol.",
+          "Solución limpia: cero contenedores en calle y ahorro del 45% al 60% frente a levantar y volver a solar.",
+        ],
+      },
+      {
+        heading: "Los 3 puntos críticos por donde entra el agua en una terraza",
+        paragraphs: [
+          "Aplicar un impermeabilizante a rodillo sin tratar antes los puntos singulares es la causa número uno de que reaparezcan goteras a los pocos meses. Un aplicador homologado siempre refuerza estas tres zonas:",
+        ],
+        bullets: [
+          "Rodapiés y encuentros verticales: la dilatación térmica entre el suelo y el muro abre fisuras perimetrales que requieren banda geotextil embebida en poliuretano.",
+          "Sumideros y bajantes: el cuello entre la tubería de PVC y el mortero suele agrietarse; se fresa y sella con masilla elastomérica de alto módulo.",
+          "Juntas de dilatación y grietas > 2 mm: se abren con radial, se aspiran y se rellenan antes de imprimir toda la superficie.",
+        ],
+      },
+      {
+        heading: "Qué sistema elegir según si quieres tapar o conservar la baldosa",
+        paragraphs: [
+          "La elección depende de la estética deseada y del estado real de la cerámica actual. No todos los productos sirven para uso transitable diario bajo el sol intenso de Andalucía.",
+        ],
+        bullets: [
+          "Membrana transparente alifática (28–40 €/m²): mantiene a la vista el barro cocido, mármol o gres rústico.",
+          "Poliuretano líquido transitable (30–45 €/m²): capa continua pigmentada (gris, teja o blanco) que sella fisuras de hasta 2 mm.",
+          "Poliurea proyectada en caliente (48–75 €/m²): máxima resistencia mecánica para áticos con pérgolas, jacuzzis o tránsito intenso.",
+        ],
+      },
+    ],
+    howTo: {
+      title: "Proceso profesional para eliminar goteras sin picar en 48 horas",
+      totalTimeIso: "P2D",
+      steps: [
+        {
+          name: "Inspección de humedad y fijación de piezas sueltas",
+          text: "Se comprueba con higrómetro que no exista agua embolsada bajo el solado y se rejuntan o fijan las baldosas puntualmente sueltas.",
+          duration: "PT2H",
+        },
+        {
+          name: "Hidrolimpieza y apertura mecánica del poro",
+          text: "Lavado a alta presión y lijado con disco de diamante sobre gres esmaltado o porcelánico para asegurar el anclaje químico.",
+          duration: "PT3H",
+        },
+        {
+          name: "Tratamiento de encuentros, petos y sumideros",
+          text: "Cordón de masilla de poliuretano en todo el perímetro y refuerzo con malla de fibra o geotextil en puntos singulares.",
+          duration: "PT3H",
+        },
+        {
+          name: "Imprimación y doble capa de membrana continua UV",
+          text: "Extendido de imprimación epoxi/poliuretano y dos manos cruzadas de membrana alifática transitable con acabado antideslizante opcional.",
+          duration: "PT16H",
+        },
+      ],
+    },
+    faqs: [
+      {
+        question: "¿Cuánto cuesta quitar goteras en una terraza de 50 m² sin obras?",
+        answer:
+          "Para una terraza estándar de 50 m² en Málaga, el presupuesto completo con poliuretano líquido alifático oscila entre 1.550 € y 2.250 € (IVA aparte), incluyendo preparación del soporte, sellado de juntas y garantía por escrito.",
+      },
+      {
+        question: "¿Puedo aplicar pintura impermeabilizante de bricolaje para ahorrar?",
+        answer:
+          "Las pinturas acrílicas o cauchos domésticos sobre baldosa esmaltada suelen despegarse en 1 o 2 veranos por falta de imprimación y baja resistencia al agua estancada. Para goteras reales sobre vivienda habitada es imprescindible usar sistemas de poliuretano alifático o poliurea certificados.",
+      },
+      {
+        question: "¿Qué pasa si hay agua acumulada debajo de las baldosas?",
+        answer:
+          "Si el mortero inferior está saturado, antes de sellar conviene instalar aireadores de cubierta o esperar varios días secos para evitar que la presión de vapor genere ampollas en la membrana nueva.",
+      },
+    ],
+    relatedSlugs: [
+      "precios/impermeabilizar-terraza-sin-obras-malaga",
+      "blog/humedades-techo-debajo-de-terraza-solucion",
+      "sistemas/impermeabilizacion-transparente-baldosas",
+    ],
+  },
+  {
+    slug: "blog/mejor-impermeabilizante-terrazas-transitables-precio",
+    title: "Mejor Impermeabilizante para Terrazas Transitables: Comparativa y Precio m²",
+    metaDescription:
+      "Análisis técnico de los mejores impermeabilizantes transitables para terrazas exteriores en 2026: poliurea, poliuretano alifático, resina transparente y caucho con fibra.",
+    kicker: "Comparativa de Sistemas · Precios 2026",
+    h1: "Mejor impermeabilizante para terrazas transitables: comparativa y precio m²",
+    keyMetricBadge: "Relación calidad-precio: Poliuretano 30–45 €/m²",
+    directAnswer:
+      "El mejor impermeabilizante para terrazas transitables residenciales es el poliuretano líquido alifático (30–45 €/m², vida útil de 12–15 años), por su elasticidad continua y resistencia al sol. Para tráfico muy intenso o grandes áticos, la poliurea pura proyectada (48–75 €/m²) dura 15–25 años; si buscas conservar la baldosa vista, elige membrana transparente alifática (28–40 €/m²).",
+    datePublished: "2026-12-07",
+    dateModified: "2026-12-07",
+    breadcrumbs: [
+      { label: "Inicio", href: "/" },
+      { label: "Blog", href: "/blog/" },
+      {
+        label: "Mejor impermeabilizante transitable",
+        href: "/blog/mejor-impermeabilizante-terrazas-transitables-precio/",
+      },
+    ],
+    showCalculator: true,
+    serviceOffer: homePageData.serviceOffer,
+    comparisonTable: {
+      caption: "Comparativa de impermeabilizantes transitables instalados en Málaga (2026)",
+      headers: [
+        "Impermeabilizante",
+        "Precio m² instalado",
+        "Resistencia al tránsito",
+        "Vida útil real",
+        "Uso recomendado",
+      ],
+      rows: [
+        {
+          cells: [
+            "Poliuretano líquido alifático",
+            "30 – 45 €/m²",
+            "Alta (uso diario + mobiliario)",
+            "12 – 15 años",
+            "Terrazas y áticos de 25 a 120 m²",
+          ],
+          highlighted: true,
+        },
+        {
+          cells: [
+            "Poliurea pura en caliente",
+            "48 – 75 €/m²",
+            "Muy alta (industrial / piscinas)",
+            "15 – 25 años",
+            "Grandes cubiertas > 80 m² o tráfico severo",
+          ],
+        },
+        {
+          cells: [
+            "Membrana transparente alifática",
+            "28 – 40 €/m²",
+            "Media-alta (peatonal doméstico)",
+            "8 – 12 años",
+            "Baldosas sanas que no se quieren tapar",
+          ],
+        },
+        {
+          cells: [
+            "Caucho acrílico con fibra",
+            "20 – 30 €/m²",
+            "Baja (solo tránsito de mantenimiento)",
+            "4 – 6 años",
+            "Cubiertas no transitables o parche temporal",
+          ],
+        },
+      ],
+      footnote:
+        "Tarifas orientativas en Málaga provincia con soporte firme y limpieza previa incluida. Mínimo habitual de obra: 950–1.300 €.",
+    },
+    sections: [
+      {
+        heading: "Qué exige una terraza transitable en el clima de Málaga",
+        paragraphs: [
+          "En la Costa del Sol una cubierta exterior supera los 60 °C superficiales en verano y soporta choques térmicos de más de 30 °C entre el día y la noche. Muchos impermeabilizantes que funcionan en el norte de España se cuartean o reblandecen aquí.",
+        ],
+        bullets: [
+          "Estabilidad UV alifática: evita que la membrana se cale, pierda elasticidad o amarillee en dos veranos.",
+          "Puenteo de fisuras (> 200% elongación): absorbe las dilataciones del forjado sin romperse.",
+          "Resistencia a hidrólisis: soporta agua estancada puntual en zonas de pendiente justa sin reblandecerse.",
+        ],
+      },
+      {
+        heading: "Cuándo compensa pagar más por poliurea proyectada",
+        paragraphs: [
+          "Aunque el poliuretano alifático es el rey en viviendas particulares de 30 a 100 m², la poliurea proyectada en caliente justifica su sobrecoste (48–75 €/m²) en escenarios concretos:",
+        ],
+        bullets: [
+          "Comunidades de vecinos y soláriums con paso constante de tumbonas, carros o mantenimiento.",
+          "Terrazas de más de 100 m² donde el coste fijo del furgón reactor se diluye y el precio por m² baja.",
+          "Necesidad de reapertura inmediata: la poliurea cura en segundos y permite pisar en menos de una hora.",
+        ],
+      },
+      {
+        heading: "Errores al comparar presupuestos por metro cuadrado",
+        paragraphs: [
+          "Dos presupuestos aparentemente iguales pueden esconder diferencias enormes en durabilidad. Antes de decidir por precio bajo, revisa estos tres datos en la oferta:",
+        ],
+        bullets: [
+          "Consumo mínimo garantizado en kg/m²: un poliuretano transitable serio exige al menos 1,5–2,0 kg/m² secos.",
+          "Tipo de imprimación sobre cerámica: sobre gres esmaltado es obligatoria imprimación epoxi o de poliuretano puente.",
+          "Topcoat alifático de cierre: imprescindible si la base de poliuretano o poliurea es aromática.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "¿Cuál es el impermeabilizante más duradero para una terraza que se pisa a diario?",
+        answer:
+          "La poliurea pura en caliente protegida con topcoat alifático es el sistema más resistente (15–25 años). Como alternativa más económica sin maquinaria pesada, el poliuretano líquido alifático de doble componente ofrece 12–15 años de servicio fiable.",
+      },
+      {
+        question: "¿El acabado continuo de poliuretano es personalizable?",
+        answer:
+          "Sí. Se suministra habitualmente en gris claro (el más fresco frente al sol de Málaga), gris pizarra, blanco reflectante o rojo teja, y admite árido de cuarzo o microesfera antideslizante.",
+      },
+      {
+        question: "¿Se puede colocar césped artificial encima después de impermeabilizar?",
+        answer:
+          "Sí, tanto sobre poliuretano alifático como sobre poliurea totalmente curados se puede instalar césped artificial drenante sin perforar la membrana con tacos ni tornillos.",
+      },
+    ],
+    relatedSlugs: [
+      "sistemas/poliurea-vs-poliuretano-terrazas",
+      "blog/caucho-clorado-vs-poliuretano-transitable-terrazas",
+      "guias/como-impermeabilizar-terraza-80-100-m2",
+    ],
+  },
+  {
+    slug: "blog/humedades-techo-debajo-de-terraza-solucion",
+    title: "Humedades en el Techo Debajo de una Terraza en Málaga: Diagnóstico y Solución",
+    metaDescription:
+      "Cómo identificar si la mancha de humedad bajo tu terraza viene de filtración por juntas, condensación o tubería rota, y cómo repararla sin obras.",
+    kicker: "Diagnóstico Técnico · Patologías de Cubierta",
+    h1: "Humedades en el techo debajo de una terraza en Málaga: diagnóstico y solución",
+    keyMetricBadge: "Reparación sin obra: 30 – 55 €/m²",
+    directAnswer:
+      "Las humedades en el techo debajo de una terraza suelen deberse a filtraciones por juntas y sumideros (70% de los casos), rotura de bajantes o condensación intersticial. Si la mancha empeora tras la lluvia o aparece en el perímetro del techo, la solución definitiva sin levantar el suelo cuesta entre 30 € y 55 €/m² con poliuretano líquido alifático y refuerzo perimetral en 24–48 horas.",
+    datePublished: "2026-12-07",
+    dateModified: "2026-12-07",
+    breadcrumbs: [
+      { label: "Inicio", href: "/" },
+      { label: "Blog", href: "/blog/" },
+      {
+        label: "Humedades en techo debajo de terraza",
+        href: "/blog/humedades-techo-debajo-de-terraza-solucion/",
+      },
+    ],
+    sections: [
+      {
+        heading: "Cómo distinguir filtración de terraza vs condensación o fuga de fontanería",
+        paragraphs: [
+          "Antes de contratar cualquier impermeabilización conviene confirmar el origen exacto de la mancha en el techo inferior, ya que un diagnóstico erróneo no resolverá el problema:",
+        ],
+        bullets: [
+          "Filtración desde la terraza: la mancha tiene cerco amarillento/salitre, se humedece o gotea horas después de llover o baldear, y suele ubicarse bajo juntas, sumideros o encuentros con muros.",
+          "Rotura de bajante o desagüe: mancha localizada y activa aunque no haya llovido si pasa agua de aire acondicionado, lavadero o riego.",
+          "Condensación por puente térmico: moho negro punteado en esquinas de dormitorios bajo terrazas sin aislamiento, especialmente en invierno con poca ventilación.",
+        ],
+      },
+      {
+        heading: "Por qué el agua aparece lejos de la grieta real",
+        paragraphs: [
+          "Cuando el agua atraviesa una junta abierta en la cerámica de la terraza superior, circula horizontalmente por encima de la antigua tela asfáltica deteriorada o por el relleno de pendientes hasta encontrar una fisura en el forjado o el paso de un tubo eléctrico.",
+          "Por ese motivo, parchear únicamente el metro cuadrado justo encima de la gotera interior casi nunca funciona: hay que impermeabilizar todo el paño completo de la terraza hasta remontar 15–20 cm en los petos.",
+        ],
+      },
+      {
+        heading: "Solución definitiva sin demoler y qué hacer con el techo interior",
+        paragraphs: [
+          "Una vez sellada la cubierta superior con membrana continua transitable (poliuretano alifático o poliurea), el forjado necesita entre 2 y 4 semanas para evacuar la humedad residual antes de pintar por dentro.",
+        ],
+        bullets: [
+          "Exterior: sellado integral sin escombros en 24–48 h con garantía de estanqueidad por escrito.",
+          "Prueba de estanqueidad opcional: llenado controlado o riego tras el curado para verificar cero paso de agua.",
+          "Interior: raspado de pintura abombada, imprimación antimanchas al disolvente y pintura plástica transpirable una vez seco el soporte.",
+        ],
+      },
+    ],
+    howTo: {
+      title: "Protocolo de diagnóstico antes de impermeabilizar tu terraza",
+      totalTimeIso: "PT3H",
+      steps: [
+        {
+          name: "Registro visual y mapeo de la mancha interior",
+          text: "Comprueba si la humedad crece tras lluvias en Málaga o tras regar macetas y limpiar con manguera.",
+          duration: "PT30M",
+        },
+        {
+          name: "Inspección de sumideros, rodapiés y juntas superiores",
+          text: "Revisa si falta lechada en el solado, si el rodapié cerámico está despegado o si hay grietas en los encuentros con la fachada.",
+          duration: "PT45M",
+        },
+        {
+          name: "Medición de humedad y prueba de firmeza del pavimento",
+          text: "Un técnico verifica con higrómetro y prueba acústica si las baldosas admiten membrana líquida directa sin levantado.",
+          duration: "PT1H",
+        },
+      ],
+    },
+    faqs: [
+      {
+        question: "¿Si impermeabilizo por encima dejará de gotear enseguida el techo de abajo?",
+        answer:
+          "Dejará de entrar agua nueva desde el primer día, aunque el mortero húmedo atrapado en el forjado puede tardar entre 7 y 21 días en secar por completo dependiendo de la ventilación y la época del año.",
+      },
+      {
+        question: "¿Quién paga si la terraza es privativa pero cubre el techo de un vecino?",
+        answer:
+          "En comunidades de propietarios en España, cuando la filtración afecta al elemento común (forjado o impermeabilización estructural) suele responder la comunidad, salvo que se demuestre mal uso o reforma no autorizada del propietario; un informe técnico ayuda a aclararlo.",
+      },
+      {
+        question: "¿Sirve la resina transparente si ya tengo humedades graves abajo?",
+        answer:
+          "Solo si todas las baldosas están intactas, bien adheridas y con pendiente correcta. Cuando ya existen filtraciones activas y juntas muy degradadas, el poliuretano pigmentado continuo ofrece mayor espesor (1,5–2,0 mm) y seguridad.",
+      },
+    ],
+    relatedSlugs: [
+      "blog/como-quitar-goteras-terraza-sin-levantar-suelo",
+      "precios/impermeabilizar-terraza-sin-obras-malaga",
+      "zonas/benalmadena",
+    ],
+  },
+  {
+    slug: "blog/caucho-clorado-vs-poliuretano-transitable-terrazas",
+    title: "Caucho Clorado vs Poliuretano Transitable en Terrazas: Cuál Dura Más",
+    metaDescription:
+      "Comparativa real entre caucho acrílico con fibra y poliuretano líquido transitable en terrazas de Málaga: precio €/m², durabilidad al sol, espesor y mantenimiento.",
+    kicker: "Comparativa de Materiales · Durabilidad Real",
+    h1: "Caucho clorado vs poliuretano transitable en terrazas: cuál dura más",
+    keyMetricBadge: "Caucho 4–6 años · Poliuretano 12–15 años",
+    directAnswer:
+      "El poliuretano líquido transitable dura entre 12 y 15 años (30–45 €/m²), el doble o triple que el caucho acrílico con fibra o clorocaucho (4–6 años, 20–30 €/m²). En terrazas pisables de Málaga, el caucho suele reblandecerse con el calor, ampollarse en charcos y pelarse sobre baldosa cerámica, mientras el poliuretano alifático crea una membrana elástica continua de alta resistencia mecánica y UV.",
+    datePublished: "2026-12-07",
+    dateModified: "2026-12-07",
+    breadcrumbs: [
+      { label: "Inicio", href: "/" },
+      { label: "Blog", href: "/blog/" },
+      {
+        label: "Caucho vs poliuretano transitable",
+        href: "/blog/caucho-clorado-vs-poliuretano-transitable-terrazas/",
+      },
+    ],
+    showCalculator: true,
+    serviceOffer: homePageData.serviceOffer,
+    comparisonTable: {
+      caption: "Caucho acrílico / clorocaucho vs Poliuretano líquido alifático en terrazas",
+      headers: [
+        "Criterio técnico",
+        "Caucho acrílico / clorocaucho",
+        "Poliuretano líquido alifático",
+      ],
+      rows: [
+        { cells: ["Precio instalado en Málaga", "20 – 30 €/m²", "30 – 45 €/m²"] },
+        {
+          cells: [
+            "Vida útil real bajo sol intenso",
+            "4 – 6 años (requiere repintado)",
+            "12 – 15 años",
+          ],
+          highlighted: true,
+        },
+        {
+          cells: [
+            "Comportamiento con agua estancada",
+            "Se reblandece y ampolla",
+            "Resiste encharcamiento puntual",
+          ],
+        },
+        {
+          cells: [
+            "Tránsito diario con mesas y sillas",
+            "Baja resistencia a punzonamiento",
+            "Alta resistencia mecánica y abrasión",
+          ],
+        },
+        {
+          cells: [
+            "Adherencia sobre gres esmaltado",
+            "Deficiente (tiende a pelarse)",
+            "Excelente con imprimación epoxi/PU",
+          ],
+        },
+      ],
+      footnote:
+        "Coste total a 12 años para 60 m²: el caucho exige 2 o 3 aplicaciones (3.000–4.500 € acumulados) frente a una sola aplicación de poliuretano (1.800–2.700 €).",
+    },
+    sections: [
+      {
+        heading: "La confusión habitual entre clorocaucho, caucho acrílico y poliuretano",
+        paragraphs: [
+          "En tiendas de pintura suele llamarse «caucho» o «pintura antigoteras» a resinas acrílicas en dispersión acuosa (a veces con fibra de vidrio picada) o a esmaltes de clorocaucho. Aunque su precio por bote es atractivo, no están formulados para resistir mobiliario, tacones ni estancamientos de agua.",
+        ],
+        bullets: [
+          "Caucho acrílico: base agua, permeable al vapor, pierde adherencia cuando queda agua retenida varios días.",
+          "Clorocaucho: más rígido con el paso de los años, tiende a cuartearse por choque térmico en cubiertas muy soleadas.",
+          "Poliuretano líquido alifático: membrana elastomérica certificada (ETAG 005) que mantiene su elasticidad entre -20 °C y +80 °C.",
+        ],
+      },
+      {
+        heading: "Por qué lo barato sale más caro a partir del tercer verano",
+        paragraphs: [
+          "Cuando un caucho acrílico empieza a levantarse sobre baldosa cerámica en Málaga, no basta con dar otra mano encima: hay que decapar mecánicamente todo el revestimiento despegado antes de poder aplicar un sistema profesional.",
+        ],
+        bullets: [
+          "Coste oculto de decapado: retirar pintura de caucho bufada encarece la obra entre 8 y 14 €/m² adicionales.",
+          "Rentabilidad real a 12 años: una sola intervención con poliuretano alifático ahorra hasta un 40% respecto a repintar con caucho cada 4 años.",
+        ],
+      },
+      {
+        heading: "¿Cuándo sí puede tener sentido usar caucho acrílico?",
+        paragraphs: [
+          "El caucho con fibra solo es recomendable como solución temporal económica en cubiertas no transitables de mortero poroso sin charcos (por ejemplo, un tejado plano donde solo sube el técnico una vez al año) o para salir del paso antes de una reforma integral prevista a corto plazo.",
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: "¿Se puede aplicar poliuretano encima de una terraza ya pintada con caucho?",
+        answer:
+          "Depende del estado del caucho previo. Si está firme en toda la superficie se puede lijar y dar imprimación puente específica, aunque si presenta ampollas o zonas peladas es obligatorio retirarlo por completo para no comprometer la adherencia del poliuretano.",
+      },
+      {
+        question: "¿El poliuretano líquido amarillea con el sol de la Costa del Sol?",
+        answer:
+          "Solo los poliuretanos aromáticos pierden color al sol. Si se aplica poliuretano 100% alifático (o aromático sellado con capa final alifática UV), mantiene su color y elasticidad durante más de una década.",
+      },
+      {
+        question: "¿Cuánto tarda en secar el poliuretano frente al caucho?",
+        answer:
+          "Ambos requieren unas 24–48 horas de aplicación completa en dos manos, aunque el poliuretano de calidad profesional alcanza resistencia temprana a la lluvia ligera en 4–6 horas y tránsito peatonal completo a las 24–48 h del cierre.",
+      },
+    ],
+    relatedSlugs: [
+      "sistemas/poliurea-vs-poliuretano-terrazas",
+      "blog/mejor-impermeabilizante-terrazas-transitables-precio",
+      "precios/impermeabilizar-terraza-sin-obras-malaga",
+    ],
+  },
+];
+
 export const nichePages: NichePageData[] = [
   ...baseNichePages,
+  ...blogPages,
   ...costaDelSolZones.map(buildZonePage),
 ];
 

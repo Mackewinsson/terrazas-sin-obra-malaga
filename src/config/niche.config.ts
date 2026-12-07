@@ -81,5 +81,6 @@ export const nicheConfig = {
     { label: "Poliurea vs Poliuretano", href: "/sistemas/poliurea-vs-poliuretano-terrazas/" },
     { label: "Transparente", href: "/sistemas/impermeabilizacion-transparente-baldosas/" },
     { label: "Marbella", href: "/zonas/marbella/" },
+    { label: "Blog", href: "/blog/" },
   ],
 };
